@@ -1,5 +1,14 @@
 # NenoCore-8B
 
+![NenoCore: Swahili, written faster](assets/banner.svg)
+
+![The same Swahili passage streamed by the adapted-from model and by NenoCore-8B](assets/demo.gif)
+
+<sub>The same FLORES-200 passage in Swahili: a replay of real tokenisations,
+streamed at the decode speed measured in llama.cpp on an Apple M4 (12
+tokens per second for both models) and shown at 2× speed. The text colour
+changes at each token boundary.</sub>
+
 NenoCore-8B is an 8B Swahili and English assistant from
 [Quantile Labs](https://quantilelabs.com/), built with Llama 3.1. It adds
 5,000 Swahili tokens to the Llama 3.1 vocabulary. As a result, Swahili
@@ -16,6 +25,8 @@ This repository holds usage examples and the script that reproduces the
 model card's FLORES scores.
 
 ## Results
+
+![NenoCore-8B against the adapted-from model: speed-up, token reduction and quality](assets/results.gif)
 
 The baseline is the model NenoCore-8B was adapted from: Lugha-Llama-8B-wura,
 with Llama 3.1 8B Instruct's chat behaviour.
