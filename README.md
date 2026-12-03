@@ -1,6 +1,6 @@
-# NenoCore-8B
+<p align="center"><a href="https://quantilelabs.com/"><img src="assets/nenocore-header.gif" alt="NenoCore: Llama 3.1, made faster and lighter for Swahili. The same Swahili sentence takes 60 tokens with the Llama 3.1 tokenizer and 38 with NenoCore." width="100%"></a></p>
 
-![NenoCore: Swahili, written faster](assets/banner.svg)
+# NenoCore-8B
 
 ![The same Swahili passage streamed by the adapted-from model and by NenoCore-8B](assets/demo.gif)
 
