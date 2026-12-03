@@ -1,10 +1,10 @@
 cff-version: 1.2.0
-message: "If you use NenoCore-8B, please cite it as below."
-title: "NenoCore-8B"
+message: "If you use Llama-NenoCore-8B, please cite it as below."
+title: "Llama-NenoCore-8B"
 type: software
 authors:
   - name: "Quantile Labs"
-repository-code: "https://github.com/Quantile-Labs/nenocore"
+repository-code: "https://github.com/Quantile-Labs/Llama-NenoCore-8B"
 url: "https://huggingface.co/quantile-labs/NenoCore-8B"
 license: Apache-2.0
 date-released: "2026-12-03"

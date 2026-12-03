@@ -1,6 +1,6 @@
 <p align="center"><a href="https://quantilelabs.com/"><img src="assets/nenocore-header.gif" alt="NenoCore: Llama 3.1, made faster and lighter for Swahili. The same Swahili sentence takes 60 tokens with the Llama 3.1 tokenizer and 38 with NenoCore." width="100%"></a></p>
 
-# NenoCore-8B
+# Llama-NenoCore-8B
 
 ![The same Swahili passage streamed by the adapted-from model and by NenoCore-8B](assets/demo.gif)
 
@@ -9,7 +9,7 @@ streamed at the decode speed measured in llama.cpp on an Apple M4 (12
 tokens per second for both models) and shown at 2× speed. The text colour
 changes at each token boundary.</sub>
 
-NenoCore-8B is an 8B Swahili and English assistant from
+Llama-NenoCore-8B (published on Hugging Face as NenoCore-8B) is an 8B Swahili and English assistant from
 [Quantile Labs](https://quantilelabs.com/), built with Llama 3.1. It adds
 5,000 Swahili tokens to the Llama 3.1 vocabulary. As a result, Swahili
 takes about 37% fewer tokens and is written **75% faster** on a laptop,
