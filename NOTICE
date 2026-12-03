@@ -3,11 +3,11 @@ Copyright 2026 Quantile Labs
 
 The code in this repository is licensed under the Apache License 2.0.
 
-The NenoCore-8B model weights are not part of this repository. They are
+The Llama-NenoCore-8B model weights are not part of this repository. They are
 built with Llama and are a derivative of Llama 3.1, licensed under the
 Llama 3.1 Community License, Copyright (c) Meta Platforms, Inc. All Rights
 Reserved. Use of the weights must comply with the Llama 3.1 Community
 License and Acceptable Use Policy.
 
-NenoCore-8B is adapted from Lugha-Llama-8B-wura (Buzaaba, Wettig, Adelani
+Llama-NenoCore-8B is adapted from Lugha-Llama-8B-wura (Buzaaba, Wettig, Adelani
 and Fellbaum, arXiv:2504.06536).

@@ -1,4 +1,4 @@
-"""Run NenoCore-8B (BF16) with Hugging Face Transformers.
+"""Run Llama-NenoCore-8B (BF16) with Hugging Face Transformers.
 
 Needs a GPU with about 18 GB of memory, or Apple silicon with 24 GB or more.
 
@@ -8,7 +8,7 @@ Needs a GPU with about 18 GB of memory, or Apple silicon with 24 GB or more.
 
 from transformers import AutoModelForCausalLM, AutoTokenizer
 
-repo = "quantile-labs/NenoCore-8B"
+repo = "quantile-labs/Llama-NenoCore-8B"
 tok = AutoTokenizer.from_pretrained(repo)
 model = AutoModelForCausalLM.from_pretrained(repo, dtype="bfloat16", device_map="auto")
 

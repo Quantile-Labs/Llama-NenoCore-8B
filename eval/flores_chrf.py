@@ -1,4 +1,4 @@
-"""Score NenoCore-8B (or any chat model) on FLORES-200 devtest with chrF++.
+"""Score Llama-NenoCore-8B (or any chat model) on FLORES-200 devtest with chrF++.
 
 Reproduces the FLORES rows of the model card. The model is reached through
 any OpenAI-compatible server: llama.cpp's `llama-server` for the GGUF, or
@@ -57,7 +57,7 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--flores", type=Path, required=True, help="unpacked flores200_dataset folder")
     ap.add_argument("--direction", choices=sorted(INSTRUCTION), default="en-sw")
     ap.add_argument("--url", default="http://127.0.0.1:8080/v1", help="OpenAI-compatible base URL")
-    ap.add_argument("--model", default="NenoCore-8B", help="model name sent to the server")
+    ap.add_argument("--model", default="Llama-NenoCore-8B", help="model name sent to the server")
     ap.add_argument("--limit", type=int, default=0, help="first N sentences only (0 = all 1,012)")
     ap.add_argument("--workers", type=int, default=1, help="parallel requests (match the server's slots)")
     ap.add_argument("--out", type=Path, help="write outputs and score as JSON")
