@@ -19,7 +19,6 @@ and translation is more accurate than in the model it was adapted from.
   on Hugging Face, as BF16 safetensors and a 4.9 GB Q4_K_M GGUF.
 - **Model card:** on the Hugging Face page. It covers the full
   evaluation, intended use, limitations and licence.
-- **Method:** the WazoCore paper (Quantile Labs, PAPER_LINK).
 
 This repository holds usage examples and the script that reproduces the
 model card's FLORES scores.
