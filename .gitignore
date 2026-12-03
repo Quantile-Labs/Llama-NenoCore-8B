@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+.env*
+*.gguf
+*.safetensors
+flores200_dataset/
+flores200_dataset.tar.gz
+outputs/
+.DS_Store

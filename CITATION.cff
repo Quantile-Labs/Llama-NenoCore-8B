@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use NenoCore-8B, please cite it as below."
+title: "NenoCore-8B"
+type: software
+authors:
+  - name: "Quantile Labs"
+repository-code: "https://github.com/Quantile-Labs/nenocore"
+url: "https://huggingface.co/quantile-labs/NenoCore-8B"
+license: Apache-2.0
+date-released: "2026-12-03"
+references:
+  - type: article
+    title: "Lugha-Llama: Adapting Large Language Models for African Languages"
+    authors:
+      - family-names: Buzaaba
+        given-names: Happy
+      - family-names: Wettig
+        given-names: Alexander
+      - family-names: Adelani
+        given-names: David Ifeoluwa
+      - family-names: Fellbaum
+        given-names: Christiane
+    year: 2025
+    identifiers:
+      - type: other
+        value: "arXiv:2504.06536"
