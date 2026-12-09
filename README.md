@@ -1,8 +1,8 @@
-<p align="center"><a href="https://quantilelabs.com/"><img src="assets/nenocore-header.gif" alt="NenoCore: Llama 3.1, made faster and lighter for Swahili. The same Swahili sentence takes 60 tokens with the Llama 3.1 tokenizer and 38 with NenoCore." width="100%"></a></p>
+<p align="center"><a href="https://quantilelabs.com/"><img src="assets/nenocore-header.gif" alt="NenoCore: smarter, faster and lighter for Swahili. The same Swahili sentence takes 60 tokens in the base model and 38 in NenoCore." width="100%"></a></p>
 
 # Llama-NenoCore-8B
 
-![The same Swahili passage streamed by the adapted-from model and by Llama-NenoCore-8B](assets/demo.gif)
+![The same Swahili passage streamed by the base model and by Llama-NenoCore-8B](assets/demo.gif)
 
 <sub>The same FLORES-200 passage in Swahili: a replay of real tokenisations,
 streamed at the decode speed measured in llama.cpp on an Apple M4 (12
@@ -10,8 +10,8 @@ tokens per second for both models) and shown at 2× speed. The text colour
 changes at each token boundary.</sub>
 
 Llama-NenoCore-8B is an 8B Swahili and English assistant from
-[Quantile Labs](https://quantilelabs.com/), built with Llama 3.1. It adds
-5,000 Swahili tokens to the Llama 3.1 vocabulary. As a result, Swahili
+[Quantile Labs](https://quantilelabs.com/). It adds 5,000 Swahili tokens
+to the base model's vocabulary. As a result, Swahili
 takes about 37% fewer tokens and is written **75% faster** on a laptop,
 and translation is more accurate than in the model it was adapted from.
 
@@ -27,8 +27,7 @@ model card's FLORES scores.
 
 ![Llama-NenoCore-8B against the adapted-from model: speed-up, token reduction and quality](assets/results.gif)
 
-The baseline is the model Llama-NenoCore-8B was adapted from: Lugha-Llama-8B-wura,
-with Llama 3.1 8B Instruct's chat behaviour.
+The baseline is the model Llama-NenoCore-8B was adapted from.
 
 | | Adapted-from model | Llama-NenoCore-8B |
 |---|---|---|
@@ -58,10 +57,9 @@ pip install "transformers>=4.45" torch accelerate
 python examples/chat_transformers.py
 ```
 
-Llama-NenoCore-8B uses its own tokenizer, which is Llama 3.1's plus 5,000
-Swahili tokens. Load the tokenizer from the Llama-NenoCore-8B repository, not
-from Llama 3.1. Standard chat templates and OpenAI-compatible servers
-work without changes.
+Llama-NenoCore-8B uses its own tokenizer, which is the base model's plus
+5,000 Swahili tokens. Load it from the Llama-NenoCore-8B repository.
+Standard chat templates and OpenAI-compatible servers work without changes.
 
 ## Reproducing the FLORES scores
 
@@ -89,7 +87,8 @@ and BF16 files.
   [Acceptable Use Policy](https://www.llama.com/llama3_1/use-policy/).
   See `NOTICE` and the model card.
 
-## Citation
+## Credit and citation
 
-See `CITATION.cff`. Llama-NenoCore-8B is adapted from Lugha-Llama
-(arXiv:2504.06536) and Meta's Llama 3.1.
+**Built with Llama.** Llama-NenoCore-8B is adapted from Lugha-Llama-8B-wura
+(arXiv:2504.06536), with the chat behaviour of Meta's Llama 3.1 8B Instruct.
+To cite Llama-NenoCore-8B, see `CITATION.cff`.
