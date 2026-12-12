@@ -1,4 +1,4 @@
-<p align="center"><a href="https://quantilelabs.com/"><img src="assets/nenocore-header.gif" alt="NenoCore: smarter, faster and lighter for Swahili. The same Swahili sentence takes 60 tokens in the base model and 38 in NenoCore." width="100%"></a></p>
+<p align="center"><a href="https://quantilelabs.com/"><img src="assets/nenocore-header.gif" alt="NenoCore: smarter and faster in Swahili, and small enough to run offline. The same Swahili sentence takes 60 tokens in the base model and 38 in NenoCore." width="100%"></a></p>
 
 # Llama-NenoCore-8B
 
